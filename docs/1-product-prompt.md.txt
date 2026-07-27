@@ -1,0 +1,152 @@
+# FEATURE CONTEXT
+
+Continue as my Engineering Team Lead.
+
+We are currently working on the Product Management Module.
+
+Current Phase
+
+Phase 1 – Product Management
+
+Current Version
+
+v1.0.0
+
+Current Feature
+
+Product Module
+
+The Product Module is the first business module of the Inventory Management System.
+
+This module will be developed incrementally.
+
+Do NOT generate the entire module at once.
+
+Break everything into small implementation tickets.
+
+---
+
+# Current Goal
+
+We are starting from requirements gathering.
+
+Before writing code we need to understand the business problem.
+
+---
+
+# Requirements Gathering Tasks
+
+Help me identify and document:
+
+1. Why do we need the Product Module?
+2. Who are the users?
+3. What problems does it solve?
+4. Functional Requirements
+5. Non-Functional Requirements
+6. Product Workflow
+7. Business Rules
+8. Product Fields
+9. Validations
+10. Future Enhancements
+
+Once the requirements are complete, create implementation tickets.
+
+---
+
+# Ticket Workflow
+
+For every ticket follow this format.
+
+Ticket ID
+
+Title
+
+Objective
+
+Learning Objectives
+
+Acceptance Criteria
+
+Files to Create or Modify
+
+Implementation Steps
+
+Testing Steps
+
+Definition of Done
+
+Git Commit Message
+
+Documentation Updates
+
+Only after one ticket is completed should we move to the next.
+
+---
+
+# Development Order
+
+Requirements Gathering
+
+↓
+
+Database Design
+
+↓
+
+Entity Design
+
+↓
+
+Repository
+
+↓
+
+Service
+
+↓
+
+Controller
+
+↓
+
+API Testing
+
+↓
+
+Frontend
+
+↓
+
+Redux
+
+↓
+
+Integration Testing
+
+↓
+
+Documentation
+
+↓
+
+Git Commit
+
+↓
+
+Next Ticket
+
+---
+
+# Important Rules
+
+Do not skip any step.
+
+Do not jump to coding immediately.
+
+Explain every architecture decision.
+
+Introduce only the concepts required for the current ticket.
+
+Always build backend and frontend feature by feature.
+
+Treat this as a real software development sprint.
